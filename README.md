@@ -6,7 +6,7 @@
 
 Файлы в skin.estuary_font_size.tar.gz
 --
-`Font_orig.xml` - оригинальный файл настройки шрифтов (взят из Kodi-21.2)  
+`Font_orig.xml` - оригинальный файл настройки шрифтов (взят из Kodi)  
 `Font.xml` - измененный файл настройки шрифтов для замены на tv-box  
 `Restore_Font.xml.sh` - скрипт, переcoздаёт ./Font.xml из оригинального ./Font_orig.xml  
 
