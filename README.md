@@ -37,7 +37,7 @@
 
 Файлы в skin.estuary_font_color.tar.gz
 --
-`Defaults_orig.xml` - оригинальный файл настройки цвета (взят из Kodi-21.2)  
+`Defaults_orig.xml` - оригинальный файл настройки цвета (взят из Kodi)  
 `Defaults.xml` - измененный файл настройки цвета для замены на tv-box  
 `Restore_Defaults.xml.sh` - скрипт, переcoздаёт ./Defaults.xml из оригинального ./Defaults_orig.xml  
 `change_color.py` - скрипт, изменение цвета текста на `silver` (фильмы, серии, заголовки)  
